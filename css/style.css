@@ -367,62 +367,7 @@ summary:focus-visible {
   font-size: 0.93rem;
   color: var(--text-sub);
   line-height: 1.95;
-  margin-bottom: 26px;
-}
-
-.top-progress {
-  padding-top: 18px;
-  border-top: 1px solid var(--line-light);
-  margin-bottom: 24px;
-}
-
-.top-progress-row {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 8px;
-}
-
-.top-progress-label {
-  font-size: 0.79rem;
-  color: var(--text-muted);
-  letter-spacing: 0.04em;
-}
-
-.top-progress-num {
-  font-family: var(--font-serif);
-  font-size: 1.14rem;
-  font-weight: 700;
-  color: var(--color-main);
-  letter-spacing: 0.04em;
-}
-
-.top-progress-num span {
-  font-size: 0.82rem;
-  font-weight: 400;
-  color: var(--text-muted);
-}
-
-.progress-line {
-  width: 100%;
-  height: 2px;
-  background: var(--line-light);
-  overflow: hidden;
-  margin-bottom: 8px;
-}
-
-.progress-line-fill {
-  height: 100%;
-  width: 3%;
-  min-width: 12px;
-  background: var(--color-accent);
-}
-
-.top-progress-note {
-  font-size: 0.77rem;
-  color: var(--text-muted);
-  line-height: 1.65;
+  margin-bottom: 28px;
 }
 
 .top-lead-links {
@@ -732,7 +677,7 @@ summary:focus-visible {
 }
 
 /* ==========================================================================
-   枠なし神社図鑑グリッド（写真と余白・下線のみ）
+   枠なし神社ガイドグリッド（写真と余白・下線のみ）
    ========================================================================== */
 .shrine-grid {
   display: grid;
@@ -907,7 +852,7 @@ summary:focus-visible {
 }
 
 /* ==========================================================================
-   記事・神社図鑑・固定ページ本文（和の組版と静謐な余白）
+   記事・神社ガイド・固定ページ本文（和の組版と静謐な余白）
    ========================================================================== */
 .article-card {
   max-width: var(--measure-max);
@@ -1422,7 +1367,7 @@ summary:focus-visible {
   border: 0;
 }
 
-/* 関連記事・図鑑への誘導帯 */
+/* 関連記事・神社ガイドへの誘導帯 */
 .guide-link-box {
   display: flex;
   flex-wrap: wrap;
@@ -1608,7 +1553,7 @@ summary:focus-visible {
 }
 
 /* ==========================================================================
-   一覧・図鑑ページのヘッダー＆フィルタ（直線ベースの静かな操作 UI）
+   一覧・神社ガイドページのヘッダー＆フィルタ（直線ベースの静かな操作 UI）
    ========================================================================== */
 .directory-header {
   padding-bottom: 26px;

@@ -43,7 +43,14 @@
     });
 
     if (resultCount) {
-      resultCount.textContent = `参拝済み ${cards.length}社中 ${visibleCount}社を表示`;
+      if (currentArea === "all" && currentBenefit === "all") {
+        resultCount.textContent = "表示条件：すべてのエリア・ご利益";
+      } else {
+        const parts = [];
+        if (currentArea !== "all") parts.push(`エリア：${currentArea}`);
+        if (currentBenefit !== "all") parts.push(`ご利益：${currentBenefit}`);
+        resultCount.textContent = `絞り込み中（${parts.join(" ／ ")}）`;
+      }
     }
     if (emptyState) {
       emptyState.hidden = visibleCount > 0;

@@ -74,7 +74,19 @@
     });
 
     if (resultCount) {
-      resultCount.textContent = `全${cards.length}件中 ${matched.length}件を表示`;
+      const sortLabel = mode === "old" ? "訪問が古い順" : "訪問が新しい順";
+      const parts = [];
+      if (selectedType !== "all") {
+        parts.push(selectedType === "report" ? "参拝・季節レポート" : "個別神社ガイド");
+      }
+      if (selectedCategory !== "all") parts.push(selectedCategory);
+      if (selectedArea !== "all") parts.push(selectedArea);
+
+      if (parts.length === 0) {
+        resultCount.textContent = `表示条件：すべて（${sortLabel}）`;
+      } else {
+        resultCount.textContent = `絞り込み中：${parts.join(" ／ ")}（${sortLabel}）`;
+      }
     }
     if (emptyState) {
       emptyState.hidden = matched.length > 0;
