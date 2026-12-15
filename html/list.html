@@ -2,101 +2,337 @@
 <html lang="ja">
 
 <head>
-      <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-EXJ5P14GCZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EXJ5P14GCZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-EXJ5P14GCZ');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1910074303691850"
+    crossorigin="anonymous"></script>
 
-  gtag('config', 'G-EXJ5P14GCZ');
-</script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1910074303691850"
-     crossorigin="anonymous"></script>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="robots" content="index, follow">
-    <link rel="stylesheet" href="../css/destyle.css">
-    <link rel="stylesheet" href="../css/list_style.css">
-    <title>投稿一覧 - Altairの山梨巡り旅</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://altair-yamanashi-kankou.com/html/list.html">
+  <link rel="icon" href="../pic/brand/favicon.svg" type="image/svg+xml">
+
+  <title>参拝レポ・記事一覧｜山梨の四季を歩く - Altairの山梨巡り日記</title>
+  <meta name="description" content="山梨県の神社巡り・初詣混雑レポート・季節の花見や紅葉スポット・個別神社ガイドの全記事一覧。カテゴリや市町村エリア、訪問日順に絞り込んで探せます。">
+
+  <meta property="og:site_name" content="山梨の四季を歩く - Altairの山梨巡り日記">
+  <meta property="og:title" content="参拝レポ・記事一覧｜山梨の四季を歩く">
+  <meta property="og:description" content="山梨の神社参拝レポートと個別神社徹底ガイドの全記事をカテゴリ・エリア・訪問日順で探せます。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://altair-yamanashi-kankou.com/html/list.html">
+  <meta property="og:image" content="https://altair-yamanashi-kankou.com/pic/brand/ogp-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/destyle.css">
+  <link rel="stylesheet" href="../css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://altair-yamanashi-kankou.com/" },
+      { "@type": "ListItem", "position": 2, "name": "参拝レポ・記事一覧", "item": "https://altair-yamanashi-kankou.com/html/list.html" }
+    ]
+  }
+  </script>
 </head>
 
 <body>
-<header class="site-header">
-    <div class="brand">
-        <div class="logo">★</div>
-        <div>
-            <div class="site-title">Altairの山梨巡り旅</div>
-            <div class="site-sub">山梨県の神社巡りの記録などをまとめた投稿一覧</div>
-        </div>
-    </div>
-    <nav class="main-nav">
-        <a href="../index.html">ホーム</a>
-        <a href="list.html" class="active">投稿一覧</a>
-    </nav>
-</header>
+  <a class="skip-link" href="#maincontent">本文へスキップ</a>
 
-<main class="post-list">
-    <h1>投稿一覧</h1>
-    <div class="list-controls">
-        <label>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <div class="brand-logo"><img src="../pic/brand/favicon.svg" alt="山梨の四季を歩く ロゴ" width="30" height="30"></div>
+        <div class="brand-text">
+          <div class="site-title">山梨の四季を歩く</div>
+          <div class="site-sub">Altairの山梨神社巡り・御朱印・季節観光記録</div>
+        </div>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="メニューを開く">
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="メインナビゲーション">
+        <a href="../index.html">ホーム</a>
+        <a href="shrines.html">神社図鑑</a>
+        <a href="list.html" aria-current="page">参拝レポ一覧</a>
+        <a href="goshuin.html">御朱印まとめ</a>
+        <a href="about.html">このサイトについて</a>
+        <a href="contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="パンくずリスト">
+    <ol class="breadcrumb">
+      <li><a href="../index.html">ホーム</a></li>
+      <li class="breadcrumb-sep" aria-hidden="true">›</li>
+      <li aria-current="page">参拝レポ・記事一覧</li>
+    </ol>
+  </nav>
+
+  <div class="page-shell">
+    <main id="maincontent">
+      <div class="directory-header">
+        <h1>参拝レポート・記事一覧</h1>
+        <p>山梨県内の神社巡り体験記（混雑・駐車場・季節レポ）と、1社ごとの基本情報をまとめた個別神社ガイドを時系列で掲載しています。種別・カテゴリ・エリア・訪問日順で絞り込めます。</p>
+      </div>
+
+      <section class="filter-panel" aria-label="記事の絞り込みと並び替え">
+        <div class="filter-row">
+          <label class="filter-select-wrap">
+            記事種別
+            <select id="typeFilter">
+              <option value="all">すべて</option>
+              <option value="report">参拝・季節レポート</option>
+              <option value="guide">個別神社ガイド</option>
+            </select>
+          </label>
+          <label class="filter-select-wrap">
             カテゴリ
             <select id="categoryFilter">
-                <option value="all">すべて</option>
+              <option value="all">すべて</option>
+              <option value="神社">神社</option>
+              <option value="お寺">お寺</option>
+              <option value="御朱印">御朱印</option>
+              <option value="季節・観光">季節・観光</option>
+              <option value="山梨グルメ">山梨グルメ</option>
             </select>
-        </label>
-        <label>
+          </label>
+          <label class="filter-select-wrap">
+            エリア
+            <select id="areaFilter">
+              <option value="all">すべてのエリア</option>
+              <option value="甲府市">甲府市</option>
+              <option value="北杜市">北杜市</option>
+              <option value="韮崎市">韮崎市</option>
+              <option value="甲斐市">甲斐市</option>
+              <option value="南アルプス市">南アルプス市</option>
+              <option value="身延町">身延町</option>
+            </select>
+          </label>
+          <label class="filter-select-wrap">
             並び順
             <select id="sortOrder">
-                <option value="new">新しい順</option>
-                <option value="old">古い順</option>
+              <option value="new">訪問が新しい順</option>
+              <option value="old">訪問が古い順</option>
             </select>
-        </label>
+          </label>
+        </div>
+      </section>
+
+      <div class="filter-status">
+        <span id="resultCount">全15件中 15件を表示</span>
+        <button type="button" class="filter-reset-btn" id="resetFilters">条件をリセット</button>
+      </div>
+
+      <div class="editorial-list" id="archiveList">
+        <article class="editorial-row" data-post-card data-type="report" data-visit-date="2026-03-27" data-categories="お寺,季節・観光" data-areas="北杜市">
+          <a class="editorial-thumb" href="jissouji_2026_spring.html">
+            <img src="../pic/web/jissouji_2026_spring/jindaizakura_high.jpg" alt="満開の實相寺・山高神代桜" width="1080" height="810" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">季節・花見レポ</span><span>訪問：2026.03.27</span><span>北杜市</span><span>お寺</span></div>
+            <h2 class="editorial-row-title"><a href="jissouji_2026_spring.html">【2026年春】實相寺・山高神代桜の満開レポ！臨時駐車場・混雑・撮影のコツ徹底ガイド</a></h2>
+            <p class="editorial-row-excerpt">日本三大桜・山高神代桜の満開現地レポート。臨時駐車場の料金や誘導、拝観料、早朝・夕方の撮影ベストタイムを紹介しています。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="report" data-visit-date="2026-01-06" data-categories="神社,御朱印,季節・観光" data-areas="北杜市,韮崎市">
+          <a class="editorial-thumb" href="misogi_otaki_wakamiyahachiman.html">
+            <img src="../pic/web/misogi_otaki_wakamiyahachiman/misogi_torii.jpg" alt="身曾岐神社の鳥居と冬の境内" width="1080" height="810" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">3社巡拝レポ</span><span>訪問：2026.01.06</span><span>北杜市・韮崎市</span><span>神社・御朱印</span></div>
+            <h2 class="editorial-row-title"><a href="misogi_otaki_wakamiyahachiman.html">【北杜・韮崎3社巡り】身曾岐神社・大滝神社・若宮八幡宮の参拝記！名水・無人御朱印・冬アクセス</a></h2>
+            <p class="editorial-row-excerpt">小淵沢IC周辺と韮崎駅近の3社を1日で巡拝。名水百選の大滝湧水や無人社の書置き御朱印、冬の防寒・凍結対策を整理しています。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="report" data-visit-date="2026-01-04" data-categories="神社,御朱印,季節・観光,山梨グルメ" data-areas="甲府市">
+          <a class="editorial-thumb" href="kanazakura_shosenkyo.html">
+            <img src="../pic/web/kanazakura/haiden.jpg" alt="金櫻神社の拝殿と初詣" width="640" height="480" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">初詣・グルメ</span><span>訪問：2026.01.04</span><span>甲府市</span><span>神社・山梨グルメ</span></div>
+            <h2 class="editorial-row-title"><a href="kanazakura_shosenkyo.html">【山梨初詣】金櫻神社の水晶印御朱印帳と冬の昇仙峡・八雲神社！1月4日＆12日の混雑実測レポ</a></h2>
+            <p class="editorial-row-excerpt">1月4日の金櫻神社混雑実態と新しい御朱印帳、ロープウェイ山頂の八雲神社＆富士山絶景、MENYA OKIBIの昆布水つけ麺の記録。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="report" data-visit-date="2026-01-03" data-categories="神社,お寺,御朱印,季節・観光" data-areas="北杜市,韮崎市,甲斐市">
+          <a class="editorial-thumb" href="jissouji_takedahachimanguu_yamagata.html">
+            <img src="../pic/web/takedahachiman/honden.jpg" alt="武田八幡宮の本殿（重要文化財）" width="640" height="480" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">初詣3社寺レポ</span><span>訪問：2026.01.03</span><span>北杜・韮崎・甲斐</span><span>神社・お寺</span></div>
+            <h2 class="editorial-row-title"><a href="jissouji_takedahachimanguu_yamagata.html">【三が日初詣レポ】實相寺・武田八幡宮・山縣神社！混雑・駐車場・午年限定御朱印を徹底紹介</a></h2>
+            <p class="editorial-row-excerpt">冬の神代桜、武田八幡宮の午年限定クリアファイル付き御朱印、夕方でも大賑わいの山縣神社を巡った三が日最終日の記録です。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="report" data-visit-date="2026-01-01" data-categories="神社,御朱印,季節・観光" data-areas="甲府市">
+          <a class="editorial-thumb" href="takeda_inazumi_gantan.html">
+            <img src="../pic/web/takeda/takeda_torii.jpg" alt="武田神社の鳥居" width="756" height="1008" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">元旦初詣レポ</span><span>訪問：2026.01.01</span><span>甲府市</span><span>神社・御朱印</span></div>
+            <h2 class="editorial-row-title"><a href="takeda_inazumi_gantan.html">【元旦初詣レポ】武田神社は徒歩30分!? 交通規制の実態と稲積神社（正ノ木さん）の待ち時間・限定御朱印</a></h2>
+            <p class="editorial-row-excerpt">元旦0時の武田神社交通規制と1月12日再訪時の比較、正ノ木さん（稲積神社）の正月限定御朱印と駐車場事情を実録しています。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="report" data-visit-date="2025-11-20" data-categories="神社,お寺,季節・観光" data-areas="南アルプス市,身延町">
+          <a class="editorial-thumb" href="inagako_homi_kuonji.html">
+            <img src="../pic/web/inagako/inagako_1.jpg" alt="南伊奈ヶ湖の鏡のような紅葉" width="1200" height="900" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">紅葉レポ</span><span>訪問：2025.11.20</span><span>南アルプス・身延</span><span>神社・お寺</span></div>
+            <h2 class="editorial-row-title"><a href="inagako_homi_kuonji.html">【秋の山梨巡り】南伊奈ヶ湖・高尾穂見神社・身延山久遠寺で紅葉と歴史を満喫する1日コース</a></h2>
+            <p class="editorial-row-excerpt">湖面に映る南伊奈ヶ湖の紅葉、高尾穂見神社、日蓮宗総本山・身延山久遠寺の菩提梯287段と奥之院思親閣を巡る秋の旅記録です。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="guide" data-visit-date="2026-01-12" data-categories="神社,御朱印" data-areas="甲府市">
+          <a class="editorial-thumb" href="shrine_takeda.html">
+            <img src="../pic/web/takeda/takeda_honden.jpg" alt="武田神社の社殿" width="756" height="1008" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">神社図鑑</span><span>参拝：2026.01.01・12</span><span>甲府市</span><span>勝運・開運</span></div>
+            <h2 class="editorial-row-title"><a href="shrine_takeda.html">武田神社（甲府市）徹底参拝ガイド｜御祭神・勝運のご利益・御朱印・駐車場時間・アクセス</a></h2>
+            <p class="editorial-row-excerpt">武田信玄公を祀る甲府の名社。授与所時間・切り絵御朱印・無料駐車場の9:00〜16:00制限や初詣規制まで整理しています。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="guide" data-visit-date="2026-01-12" data-categories="神社,御朱印" data-areas="甲府市">
+          <a class="editorial-thumb" href="shrine_kanazakura.html">
+            <img src="../pic/web/kanazakura/torii.jpg" alt="金櫻神社の鳥居" width="640" height="480" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">神社図鑑</span><span>参拝：2026.01.04・12</span><span>甲府市</span><span>金運・厄除け</span></div>
+            <h2 class="editorial-row-title"><a href="shrine_kanazakura.html">金櫻神社（甲府市）徹底参拝ガイド｜金運のご利益・鬱金の櫻・水晶印の御朱印・駐車場</a></h2>
+            <p class="editorial-row-excerpt">水晶発祥の地・金櫻神社の御祭神、鬱金の櫻の見頃、9:00〜17:00の御朱印受付、昇仙峡・八雲神社との巡り方を解説しています。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="guide" data-visit-date="2026-01-06" data-categories="神社,御朱印" data-areas="北杜市">
+          <a class="editorial-thumb" href="shrine_misogi.html">
+            <img src="../pic/web/misogi_otaki_wakamiyahachiman/misogi_haiden.jpg" alt="身曾岐神社の本殿" width="1080" height="810" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">神社図鑑</span><span>参拝：2026.01.06</span><span>北杜市</span><span>厄除け・みそぎ</span></div>
+            <h2 class="editorial-row-title"><a href="shrine_misogi.html">身曾岐神社（北杜市）徹底参拝ガイド｜天照太神・野外能楽殿・ゆずゆかりの聖地・御朱印と冬アクセス</a></h2>
+            <p class="editorial-row-excerpt">古神道「みそぎ」を伝える小淵沢の名社。神池の能楽殿、社務所受付時間、約100台の駐車場、冬のスタッドレス対策をまとめています。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="guide" data-visit-date="2026-01-06" data-categories="神社,御朱印,季節・観光" data-areas="北杜市">
+          <a class="editorial-thumb" href="shrine_otaki.html">
+            <img src="../pic/web/misogi_otaki_wakamiyahachiman/otaki_keidai.jpg" alt="大滝神社の湧水と境内" width="1080" height="810" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">神社図鑑</span><span>参拝：2026.01.06</span><span>北杜市</span><span>名水百選・無人御朱印</span></div>
+            <h2 class="editorial-row-title"><a href="shrine_otaki.html">大滝神社（北杜市）徹底参拝ガイド｜名水百選「大滝湧水」・無人御朱印のいただき方・駐車場</a></h2>
+            <p class="editorial-row-excerpt">日量約22,000トンの清流が湧く大滝湧水と大滝神社。無人社での書置き御朱印3種の拝受手順とアクセスを詳しく解説しています。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="guide" data-visit-date="2026-01-06" data-categories="神社,御朱印" data-areas="韮崎市">
+          <a class="editorial-thumb" href="shrine_wakamiyahachiman.html">
+            <img src="../pic/web/misogi_otaki_wakamiyahachiman/wakamiya_torii.jpg" alt="韮崎市の若宮八幡宮の鳥居" width="1080" height="810" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">神社図鑑</span><span>参拝：2026.01.06</span><span>韮崎市</span><span>健康・学業</span></div>
+            <h2 class="editorial-row-title"><a href="shrine_wakamiyahachiman.html">若宮八幡宮（韮崎市）徹底参拝ガイド｜イベルメクチン御守・由緒・御朱印・韮崎駅徒歩アクセス</a></h2>
+            <p class="editorial-row-excerpt">平安創建「かわらべさん」の歴史、大村智博士ゆかりのイベルメクチン構造式御守、韮崎駅徒歩約10分のアクセスと駐車場情報です。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="guide" data-visit-date="2026-01-03" data-categories="神社,御朱印" data-areas="韮崎市">
+          <a class="editorial-thumb" href="shrine_takedahachimanguu.html">
+            <img src="../pic/web/takedahachiman/mon.jpg" alt="武田八幡宮の随神門" width="640" height="480" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">神社図鑑</span><span>参拝：2026.01.03</span><span>韮崎市</span><span>重要文化財</span></div>
+            <h2 class="editorial-row-title"><a href="shrine_takedahachimanguu.html">武田八幡宮（韮崎市）徹底参拝ガイド｜重要文化財の本殿・武田氏の歴史・限定御朱印・穴場駐車場</a></h2>
+            <p class="editorial-row-excerpt">武田氏発祥の氏神。国指定重要文化財の本殿、随神門・神楽殿の見どころ、限定御朱印と無料駐車場情報をまとめています。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="guide" data-visit-date="2026-01-03" data-categories="神社,御朱印" data-areas="甲斐市">
+          <a class="editorial-thumb" href="shrine_yamagata.html">
+            <img src="../pic/web/yamagata/torii.jpg" alt="甲斐市の山縣神社鳥居" width="640" height="480" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">神社図鑑</span><span>参拝：2026.01.03</span><span>甲斐市</span><span>学業成就</span></div>
+            <h2 class="editorial-row-title"><a href="shrine_yamagata.html">山縣神社（甲斐市）徹底参拝ガイド｜学業成就・山県大弐公・国の登録有形文化財・御朱印と駐車場</a></h2>
+            <p class="editorial-row-excerpt">山梨の受験生に親しまれる学問の神様。伊勢神宮古材を用いた拝殿、大弐学問祭、書置き御朱印と甲府昭和ICからのアクセス案内。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="guide" data-visit-date="2026-01-01" data-categories="神社,御朱印" data-areas="甲府市">
+          <a class="editorial-thumb" href="shrine_inazumi.html">
+            <img src="../pic/web/inazumi/inazumi_torii.jpg" alt="稲積神社（正ノ木稲荷）の鳥居" width="1008" height="756" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">神社図鑑</span><span>参拝：2026.01.01</span><span>甲府市</span><span>商売繁盛</span></div>
+            <h2 class="editorial-row-title"><a href="shrine_inazumi.html">稲積神社／正ノ木稲荷（甲府市）徹底参拝ガイド｜御祭神・正ノ木祭り・限定御朱印・駐車場情報</a></h2>
+            <p class="editorial-row-excerpt">「正ノ木さん」として親しまれる稲積神社。GW例大祭、8:00〜17:00の社務所受付、遊亀公園隣接駐車場の注意点を解説。</p>
+          </div>
+        </article>
+
+        <article class="editorial-row" data-post-card data-type="guide" data-visit-date="2025-11-20" data-categories="神社,御朱印,季節・観光" data-areas="南アルプス市">
+          <a class="editorial-thumb" href="shrine_takaohomi.html">
+            <img src="../pic/web/takao_homi/homi_1.jpg" alt="南アルプス市の高尾穂見神社入口" width="1080" height="810" loading="lazy" decoding="async">
+          </a>
+          <div>
+            <div class="meta-line"><span class="meta-label">神社図鑑</span><span>参拝：2025.11.20</span><span>南アルプス市</span><span>県指定文化財</span></div>
+            <h2 class="editorial-row-title"><a href="shrine_takaohomi.html">高尾穂見神社（南アルプス市）徹底参拝ガイド｜県指定文化財・高尾の夜祭り・御朱印と山道アクセス</a></h2>
+            <p class="editorial-row-excerpt">保食神を祀る商売繁盛の古社。毎年11月22・23日の夜祭りと限定御朱印、資本金貸しの風習、山道アクセスと熊対策まで紹介。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <p>該当する記事はありませんでした。絞り込み条件を変更してお試しください。</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">山梨の四季を歩く - Altairの山梨巡り日記</div>
+          <p class="footer-tagline">山梨県内の神社1,300社を巡り、現地の参拝情報と四季の風景を記録しています。</p>
+        </div>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="../index.html">ホーム</a>
+          <a href="shrines.html">神社図鑑</a>
+          <a href="list.html">参拝レポ一覧</a>
+          <a href="goshuin.html">御朱印まとめ</a>
+          <a href="about.html">このサイトについて</a>
+          <a href="privacy-policy.html">プライバシーポリシー</a>
+          <a href="contact.html">お問い合わせ</a>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2026 山梨の四季を歩く - Altairの山梨巡り日記</p>
     </div>
+  </footer>
 
-    <ul class="archive-list" id="archiveList">
-        <li data-visit-date="2026-03-27" data-categories="寺社,桜,花見,山梨" data-title="【2026年春】實相寺・神代桜満開レポ！花見、混雑、駐車場、アクセス徹底ガイド" data-path="../html/jissouji_2026_spring.html">
-            <a href="../html/jissouji_2026_spring.html">
-                ・【2026年春】實相寺・神代桜満開レポ！花見、混雑、駐車場、アクセス徹底ガイド(訪問日：2026/03/27)
-            </a>
-        </li>
-        <li data-visit-date="2026-01-03" data-categories="神社,仏閣,初詣,山梨" data-title="【2026年初詣】實相寺・武田八幡宮・山縣神社。三が日の混雑・駐車場・限定御朱印を徹底レポ！" data-path="../html/jissouji_takedahachimanguu_yamagata.html">
-            <a href="../html/jissouji_takedahachimanguu_yamagata.html">
-                ・【2026年初詣】實相寺・武田八幡宮・山縣神社。三が日の混雑・駐車場・限定御朱印を徹底レポ！(訪問日：2026/01/03)
-            </a>
-        </li>
-        <li data-visit-date="2026-01-04" data-categories="神社,昇仙峡,山梨グルメ,初詣,御朱印" data-title="【2026山梨初詣】金櫻神社の御朱印帳と冬の昇仙峡。1月4日の混雑状況レポート" data-path="../html/kanazakura_shosenkyo.html">
-            <a href="../html/kanazakura_shosenkyo.html">
-                ・【2026山梨初詣】金櫻神社の御朱印帳と冬の昇仙峡。1月4日の混雑状況レポート(訪問日：2026/01/04)
-            </a>
-        </li>
-        <li data-visit-date="2026-01-01" data-categories="神社,初詣,元旦,御朱印" data-title="【2026山梨初詣】武田神社は徒歩30分!? 稲積神社の訪問記録と混雑状態のリアルレポート！" data-path="../html/takeda_inazumi_gantan.html">
-            <a href="../html/takeda_inazumi_gantan.html">
-                ・【2026山梨初詣】武田神社は徒歩30分!? 稲積神社の訪問記録と混雑状態のリアルレポート！(訪問日：2026/01/01)
-            </a>
-        </li>
-        <li data-visit-date="2025-11-20" data-categories="神社,観光,お寺,紅葉" data-title="南伊奈ヶ湖の紅葉" data-path="../html/inagako_homi_kuonji.html">
-            <a href="../html/inagako_homi_kuonji.html">
-                ・南伊奈ヶ湖→高尾穂見神社→身延山久遠寺へ紅葉を見に行ってきました(訪問日：2025/11/20)
-            </a>
-        </li>
-    </ul>
-</main>
-
-    <footer class="site-footer">
-        <div class="star-field">
-            <span></span><span></span><span></span><span></span><span></span>
-            <span></span><span></span><span></span><span></span><span></span>
-        </div>
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="privacy-policy.html">プライバシーポリシー</a>
-                <a href="contact.html">お問い合わせ</a>
-            </div>
-            <p>&copy; 2026 Altairの山梨巡り日記</p>
-        </div>
-    </footer>
-
-<script src="../js/list.js" defer></script>
+  <script src="../js/site.js" defer></script>
+  <script src="../js/list.js" defer></script>
 </body>
+
 </html>

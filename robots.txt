@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /_templates/
 
-Sitemap: https://www.altair-yamanashi-kankou.com/sitemap.xml
+Sitemap: https://altair-yamanashi-kankou.com/sitemap.xml

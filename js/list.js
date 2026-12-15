@@ -1,121 +1,103 @@
-const archiveList = document.getElementById("archiveList");
-const categoryFilter = document.getElementById("categoryFilter");
-const sortOrder = document.getElementById("sortOrder");
+"use strict";
 
-// 1. 【セキュリティ・最適化】許可するカテゴリを厳格に定義（ホワイトリスト）
-const ALLOWED_CATEGORIES = ["神社", "お寺", "観光", "山梨グルメ"];
+(function () {
+  const listContainer = document.getElementById("archiveList");
+  const typeFilter = document.getElementById("typeFilter");
+  const categoryFilter = document.getElementById("categoryFilter");
+  const areaFilter = document.getElementById("areaFilter");
+  const sortOrder = document.getElementById("sortOrder");
+  const resultCount = document.getElementById("resultCount");
+  const emptyState = document.getElementById("emptyState");
+  const resetBtn = document.getElementById("resetFilters");
 
-// 日付フォーマット
-function formatPublishedDate(date) {
-  if (!(date instanceof Date) || Number.isNaN(date.getTime())) {
-    return "日付未設定";
-  }
-  const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, "0");
-  const day = String(date.getDate()).padStart(2, "0");
-  return `${year}/${month}/${day}`;
-}
-
-// 2. 【最適化】カテゴリ選択肢の生成（HTMLの動的解析をやめ、固定リストを使用）
-function buildCategoryOptions() {
-  categoryFilter.innerHTML = '<option value="all">すべて</option>';
-  ALLOWED_CATEGORIES.forEach((category) => {
-    const option = document.createElement("option");
-    option.value = category;
-    option.textContent = category; // textContentの使用でXSS防止
-    categoryFilter.appendChild(option);
-  });
-}
-
-// 3. 【セキュリティ】URLパスのサニタイズ（ディレクトリトラバーサルや不正スキーム対策）
-function sanitizePath(path) {
-  // 英数字、ハイフン、アンダースコア、ドット、スラッシュのみ許可
-  const safePath = path.replace(/[^a-zA-Z0-9\-_\.\/]/g, "");
-  return encodeURI(safePath);
-}
-
-// フィルタリングとソートを適用して描画
-function renderPosts(allPosts) {
-  const selectedCategory = categoryFilter.value;
-  const mode = sortOrder.value;
-
-  // カテゴリでフィルタリング
-  const filtered = allPosts.filter((post) => {
-    if (selectedCategory === "all") return true;
-    return post.categories.includes(selectedCategory);
-  });
-
-  // ソートを実行
-  filtered.sort((a, b) => {
-    const aTime = a.visitDate ? a.visitDate.getTime() : 0;
-    const bTime = b.visitDate ? b.visitDate.getTime() : 0;
-    return mode === "old" ? aTime - bTime : bTime - aTime;
-  });
-
-  // HTMLへの描画
-  archiveList.innerHTML = "";
-
-  if (filtered.length === 0) {
-    const li = document.createElement("li");
-    li.className = "empty-item";
-    li.textContent = "該当する記事はありません。";
-    archiveList.appendChild(li);
+  if (!listContainer || !typeFilter || !categoryFilter || !areaFilter || !sortOrder) {
     return;
   }
 
-  filtered.forEach((post) => {
-    const li = document.createElement("li");
-    const link = document.createElement("a");
-    
-    // セキュアにパスを設定（javascript: などの不正実行を防止）
-    link.href = `../html/${sanitizePath(post.path)}`;
-    link.textContent = `・${post.title} (訪問日：${formatPublishedDate(post.visitDate)})`;
-    
-    li.appendChild(link);
-    archiveList.appendChild(li);
-  });
-}
+  const cards = Array.from(listContainer.querySelectorAll("[data-post-card]"));
 
-// HTMLからデータを抽出（ホワイトリストによる検証）
-function loadPostDataFromList() {
-  const items = Array.from(archiveList.querySelectorAll("li[data-visit-date]"));
-  
-  return items.map((item) => {
-    const dateText = item.dataset.visitDate || "";
-    const title = item.dataset.title || ""; // render時にtextContentで扱うため安全
-    const path = item.dataset.path || "";
-    
-    // 4. 【セキュリティ】HTML側の記述ミスや改ざんを防ぐため、許可リストにあるカテゴリのみ抽出
-    const categories = (item.dataset.categories || "")
-      .split(",")
-      .map((value) => value.trim())
-      .filter((category) => ALLOWED_CATEGORIES.includes(category));
+  function applyQueryParams() {
+    const params = new URLSearchParams(window.location.search);
+    const type = params.get("type");
+    const category = params.get("category");
+    const area = params.get("area");
 
-    const visitDate = dateText ? new Date(dateText) : null;
-    return { title, path, categories, visitDate };
-  });
-}
-
-function initListPage() {
-  try {
-    // 最初にセレクトボックスを構築
-    buildCategoryOptions();
-    
-    // データをロード
-    const allPosts = loadPostDataFromList();
-    
-    // 初回描画
-    renderPosts(allPosts);
-
-    // イベントリスナーの登録
-    categoryFilter.addEventListener("change", () => renderPosts(allPosts));
-    sortOrder.addEventListener("change", () => renderPosts(allPosts));
-    
-  } catch (error) {
-    console.error("Initialization error:", error);
-    archiveList.innerHTML = '<li class="empty-item">記事一覧の読み込みに失敗しました。</li>';
+    if (type && Array.from(typeFilter.options).some((o) => o.value === type)) {
+      typeFilter.value = type;
+    }
+    if (category && Array.from(categoryFilter.options).some((o) => o.value === category)) {
+      categoryFilter.value = category;
+    }
+    if (area && Array.from(areaFilter.options).some((o) => o.value === area)) {
+      areaFilter.value = area;
+    }
   }
-}
 
-// 実行
-initListPage();
+  function render() {
+    const selectedType = typeFilter.value;
+    const selectedCategory = categoryFilter.value;
+    const selectedArea = areaFilter.value;
+    const mode = sortOrder.value;
+
+    const matched = [];
+    const unmatched = [];
+
+    cards.forEach((card) => {
+      const cardType = card.dataset.type || "";
+      const cardCategories = (card.dataset.categories || "").split(",").map((s) => s.trim());
+      const cardAreas = (card.dataset.areas || "").split(",").map((s) => s.trim());
+
+      const okType = selectedType === "all" || cardType === selectedType;
+      const okCategory = selectedCategory === "all" || cardCategories.includes(selectedCategory);
+      const okArea = selectedArea === "all" || cardAreas.includes(selectedArea);
+
+      if (okType && okCategory && okArea) {
+        matched.push(card);
+      } else {
+        unmatched.push(card);
+      }
+    });
+
+    matched.sort((a, b) => {
+      const aDate = new Date(a.dataset.visitDate || "2000-01-01").getTime();
+      const bDate = new Date(b.dataset.visitDate || "2000-01-01").getTime();
+      return mode === "old" ? aDate - bDate : bDate - aDate;
+    });
+
+    matched.forEach((card) => {
+      card.hidden = false;
+      listContainer.appendChild(card);
+    });
+
+    unmatched.forEach((card) => {
+      card.hidden = true;
+    });
+
+    if (resultCount) {
+      resultCount.textContent = `全${cards.length}件中 ${matched.length}件を表示`;
+    }
+    if (emptyState) {
+      emptyState.hidden = matched.length > 0;
+    }
+  }
+
+  applyQueryParams();
+  render();
+
+  [typeFilter, categoryFilter, areaFilter, sortOrder].forEach((el) => {
+    el.addEventListener("change", render);
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      typeFilter.value = "all";
+      categoryFilter.value = "all";
+      areaFilter.value = "all";
+      sortOrder.value = "new";
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState({}, "", window.location.pathname);
+      }
+      render();
+    });
+  }
+})();
