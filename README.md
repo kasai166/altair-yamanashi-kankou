@@ -39,7 +39,6 @@
 
 ## 技術構成・SEO / AdSense対応
 
-<<<<<<< HEAD
 - **構成**: 純粋な HTML / CSS / Vanilla JS（ビルド不要・入力フォームなし・お問い合わせはGoogleフォーム）
 - **サーバー**: さくらインターネット（独自ドメイン）
 - **共通デザインシステム**: `css/destyle.css` + `css/style.css`（生成り和紙・墨色・深緑・臙脂の和モダン非カード型設計・PC2カラム/スマホ1カラム完全レスポンシブ）
@@ -47,42 +46,8 @@
 - **SEO / AdSense整備**:
   - `ads.txt` / `robots.txt` / `sitemap.xml`（`https://altair-yamanashi-kankou.com/` へ完全統一）
   - 全記事 `canonical` / OGP / Twitter Card / JSON-LD（`WebSite`, `Article`, `BreadcrumbList`）
-  - Web表示用軽量画像（`pic/web/`）＋ ブランド資産（`pic/brand/`）
+  - Web表示用軽量画像（`pic/web/`）＋ ブランド・運営者アイコン資産（`pic/brand/icon.jpg`, `pic/brand/icon_square.jpg`, `pic/brand/ogp-default.jpg`）
   - 新規記事テンプレートは公開外 `_templates/article_template.html`（`noindex, nofollow`・AdSenseタグ除去済み）へ分離
-=======
-- **サーバー:** さくらインターネット
-- **ドメイン:** 独自ドメイン取得済み
-- HTML
-- CSS
-- JavaScript
-- 静的サイト
-  
----
-
-## ディレクトリ構成
-/
-├ index.html          # トップページ
-
-　├ css/                # スタイルシート
- 
-　├ js/                 # 記事リストのソート
- 
-　├ img/                # 画像
- 
-　└ html/               # 各記事ページ
-
----
-
-## SEO・運用
-
-- Google Search Console 使用
-- Google Analytics 使用
-
-公開後4ヶ月時点
-
-- 検索表示数：約800 / 月
-- 平均CTR：5~10%
-- 平均掲載順位：約6.6位
 
 ---
 
@@ -92,11 +57,3 @@
 - 季節ごとの参拝記録の掲載
 - 御朱印情報の充実
 - 記事数50本以上を目標
-
----
-
-## コンセプト
-
-山梨の神社を巡りながら
-**「四季を歩く」**というテーマで地域の魅力を発信するサイトです。
->>>>>>> 05563594ea25a31c4a258c60e44faa7c462c2d1e

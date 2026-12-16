@@ -154,7 +154,8 @@ summary:focus-visible {
 .brand-logo img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+  border-radius: var(--radius);
 }
 
 .brand-text {
@@ -769,9 +770,17 @@ summary:focus-visible {
 }
 
 .profile-avatar {
-  width: 34px;
-  height: 34px;
+  width: 38px;
+  height: 38px;
   flex-shrink: 0;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-light);
 }
 
 .profile-name {
@@ -1188,6 +1197,38 @@ summary:focus-visible {
   color: var(--text-sumi);
 }
 
+/* 運営者プロフィール（縦長アイコン＋仕様表） */
+.about-profile-layout {
+  display: grid;
+  grid-template-columns: 164px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  margin: 26px 0 36px;
+}
+
+.about-profile-layout .info-table-wrap {
+  margin: 0;
+}
+
+.about-portrait {
+  margin: 0;
+}
+
+.about-portrait img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-light);
+}
+
+.about-portrait figcaption {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
 /* 補足・注意ブロック（漆喰トーン＋深緑または臙脂の細い左線） */
 .callout {
   background: var(--bg-shikkui);
@@ -1490,14 +1531,22 @@ summary:focus-visible {
   border-top: 1px solid var(--line-mid);
   border-bottom: 1px solid var(--line-light);
   display: flex;
-  gap: 18px;
+  gap: 20px;
   align-items: flex-start;
 }
 
 .author-box-avatar {
-  width: 40px;
-  height: 40px;
+  width: 60px;
+  height: 80px;
   flex-shrink: 0;
+}
+
+.author-box-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-light);
 }
 
 .author-box-label {
@@ -2015,8 +2064,22 @@ summary:focus-visible {
     padding: 20px 18px;
   }
 
+  .about-profile-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .about-portrait {
+    max-width: 144px;
+  }
+
   .author-box {
-    flex-direction: column;
+    gap: 16px;
+  }
+
+  .author-box-avatar {
+    width: 54px;
+    height: 72px;
   }
 
   .back-nav {
